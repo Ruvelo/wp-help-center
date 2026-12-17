@@ -26,7 +26,7 @@ jobs:
       - name: Assemble the site
         run: |
           mkdir -p build/site/art
-          cp site/index.html build/site/
+          cp -R site/. build/site/
           cp .wordpress-org/*.png build/site/art/
           cp blueprint.json build/site/
 
