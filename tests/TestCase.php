@@ -89,10 +89,7 @@ abstract class TestCase extends WP_UnitTestCase
 
     protected function user(string $role): int
     {
-        $id = self::factory()->user->create(['role' => $role]);
-        $this->assertIsInt($id);
-
-        return $id;
+        return self::factory()->user->create(['role' => $role]);
     }
 
     protected function role(string $name): \WP_Role

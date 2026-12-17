@@ -97,7 +97,7 @@ It's the WordPress sibling of [ruvelo/laravel-help-center](https://github.com/Ru
 
 ## Requirements
 
-- WordPress 7.0 or later (tested up to 7.1)
+- WordPress 7.0 or later (tested up to 7.2)
 - PHP 8.2 or later
 - Optional: the [MCP Adapter](https://github.com/WordPress/mcp-adapter) plugin, for the MCP server
 

@@ -118,6 +118,9 @@ final class Votes
 
     public static function refreshCounts(int $articleId): void
     {
+        if ($articleId < 1) {
+            return;
+        }
         $counts = self::counts($articleId);
 
         update_post_meta($articleId, ArticleType::META_YES, $counts['yes']);
